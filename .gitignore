@@ -1,0 +1,25 @@
+# .gitignore
+# Terraform state — contains resource details and can include secrets
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+
+# Variable files with real secrets
+terraform.tfvars
+*.auto.tfvars
+
+# Crash logs
+crash.log
+crash.*.log
+
+# CLI override files
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# AWS credentials, if ever accidentally placed in-project
+.aws/
+*.pem
+*.csv

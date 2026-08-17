@@ -1,0 +1,8 @@
+# terraform.tfvars.example
+aws_region   = "us-east-1"
+project_name = "aws3tier"
+
+db_username = "appadmin"
+db_password = "CHANGE_ME_TO_A_STRONG_PASSWORD"
+
+alert_email = "you@example.com"
